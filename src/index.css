@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-navy-900 text-white font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-yellow-400 text-navy-900 px-6 py-3 rounded-full font-semibold 
+           hover:bg-yellow-500 hover:scale-105 transition-all duration-200 
+           hover:shadow-lg hover:shadow-yellow-400/30;
+  }
+  
+  .btn-secondary {
+    @apply bg-navy-700 text-white px-6 py-3 rounded-full font-semibold 
+           hover:bg-navy-600 hover:scale-105 transition-all duration-200 
+           border border-navy-600 hover:border-navy-500;
+  }
+  
+  .card {
+    @apply bg-navy-800 rounded-2xl p-6 border border-navy-700 
+           hover:border-navy-600 transition-all duration-300;
+  }
+  
+  .option-card {
+    @apply bg-navy-800 rounded-xl p-6 border-2 border-navy-700 
+           hover:border-yellow-400 hover:bg-navy-700 transition-all duration-300 
+           cursor-pointer hover:scale-105 hover:shadow-lg hover:shadow-yellow-400/20;
+  }
+  
+  .option-card.selected {
+    @apply border-yellow-400 bg-navy-700 shadow-lg shadow-yellow-400/20;
+  }
+  
+  .option-card.correct {
+    @apply border-green-400 bg-green-900/20;
+  }
+  
+  .option-card.incorrect {
+    @apply border-red-400 bg-red-900/20;
+  }
+}
